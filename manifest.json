@@ -1,0 +1,1 @@
+{ "name": "LENS-E: Sehari di Nekozaka", "short_name": "Nekozaka", "start_url": "./", "display": "fullscreen", "background_color": "#631731", "theme_color": "#631731", "icons": [{ "src": "aset/ikon.png", "sizes": "512x512", "type": "image/png" }] }
