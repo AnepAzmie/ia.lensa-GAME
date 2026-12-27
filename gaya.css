@@ -54,7 +54,7 @@ section.kecil{max-height:calc(var(--H,100%) - 32px - var(--st));height:auto;inse
 @media (orientation:landscape) and (max-height:520px){#jelmateks{bottom:calc(5% + var(--sb));font-size:30px}}
 #jelmagelap{position:fixed;inset:0 0 auto;height:var(--H,100%);z-index:5;background:#0a0410;opacity:0;pointer-events:none;transition:opacity .5s}.jelmagelap #jelmagelap{opacity:1;transition:opacity .36s}
 /* ---------- one column for everything the game says (top left). Same width, same card, so nothing can ever sit on top of anything else ---------- */
-:root{--lw:min(340px,calc(100vw - 122px - var(--sl) - var(--sr)))}
+:root{--lw:min(340px,calc(100vw - 122px - var(--sl) - var(--sr)))}@media (min-width:521px),(orientation:landscape){:root{--lw:min(340px,calc(100vw - 226px - var(--sl) - var(--sr)))}}
 #lajur{position:fixed;left:calc(16px + var(--sl));top:calc(16px + var(--st));width:var(--lw);z-index:3;display:flex;flex-direction:column;align-items:flex-start;gap:10px;pointer-events:none}.foto #lajur,.belai #lajur{top:calc(82px + var(--st))}.panel #lajur{visibility:hidden}
 #misikad,#bisik,#kad,#polaroid,#ajar{background:var(--k);color:var(--i);border-radius:26px;box-shadow:0 6px 20px rgba(30,8,18,.20);max-width:100%;touch-action:none}
 #misikad{display:none;align-items:center;padding:5px;pointer-events:auto}.main:not(.foto):not(.belai):not(.panel) #misikad{display:flex}
