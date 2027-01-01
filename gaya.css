@@ -184,3 +184,6 @@ body[data-kw=pedal] #btnhon,body[data-kw=stereng] #btnhon,body[data-kw=condong] 
 @media (min-width:700px),(orientation:landscape){#dronmenu{right:calc(16px + var(--sr));top:calc(80px + var(--st))}}
 @media (orientation:landscape) and (max-height:520px){#dronmenu{grid-template-columns:1fr 1fr}.fotodron #drontinggi{right:calc(132px + var(--sr));bottom:calc(20px + var(--sb))}}
 @media (min-width:900px) and (min-height:521px){.fotodron #drontinggi{right:148px;bottom:32px}}
+/* the task card, small: only the paw and the count */
+.mengecil #tugas.on{display:none}.mengecil.adatugas #btnbuku{padding:0 14px 0 0}.mengecil.adatugas #kira{display:block}.main:not(.foto):not(.belai):not(.panel) #misikad.mengecil{min-height:0;animation:mengecil .28s cubic-bezier(.2,1.3,.4,1)}@keyframes mengecil{0%{scale:1.22 1.06;opacity:.4}}#misikad{transform-origin:0 50%}
+@media (orientation:portrait) and (max-width:520px){#misikad.mengecil{padding:6px}.mengecil.adatugas #btnbuku{height:44px;padding:0 12px 0 0;font-size:16px}}
